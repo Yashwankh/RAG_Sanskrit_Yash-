@@ -79,36 +79,4 @@ This project demonstrates a complete, modular, and CPU-optimized RAG pipeline
 for Sanskrit document question answering.
 
 
-⬆️⬆️⬆️  
-**STOP COPYING HERE — AFTER THE LAST ```**
 
----
-
-### 🔹 STEP 3 — PASTE (TO HERE ⬇️)
-
-- Paste **everything you copied** into `README.md`
-- Press **Ctrl + S** (Save)
-
----
-
-## ✅ FINAL CHECK (IMPORTANT)
-
-Your `README.md` should:
-- Start with:
-Sanskrit Document Retrieval-Augmented Generation (RAG) System
-- End with:
-for Sanskrit document question answering.
-
-
-If yes → **perfect**.
-
----
-
-## 🎯 That’s it. No more changes needed.
-
-### 👉 Next step?
-Reply with:
-- **“README done”** → I’ll tell you **exactly how to upload to GitHub**
-- Or ask if you want help with **report / interview explanation**
-
-You’re doing great 👍
